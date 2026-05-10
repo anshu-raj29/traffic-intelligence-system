@@ -1,0 +1,12 @@
+[CRITICAL] Unusual ICMP traffic spike | signal=ICMP | value=0.2075
+[WARNING] Abnormal latency event detected | signal=LATENCY | value=126
+[ALERT] Possible port scanning activity | signal=104.18.24.162 | value=120
+[WARNING] Packet burst from single source | signal=172.16.20.63 | value=185
+[CRITICAL] Unusual ICMP traffic spike | signal=ICMP | value=0.2075
+[WARNING] Abnormal latency event detected | signal=LATENCY | value=126
+[ALERT] Possible port scanning activity | signal=104.18.24.162 | value=120
+[WARNING] Packet burst from single source | signal=172.16.20.63 | value=185
+[CRITICAL] Unusual ICMP traffic spike | signal=ICMP | value=0.2075
+[WARNING] Abnormal latency event detected | signal=LATENCY | value=126
+[ALERT] Possible port scanning activity | signal=104.18.24.162 | value=120
+[WARNING] Packet burst from single source | signal=172.16.20.63 | value=185

@@ -1,0 +1,5 @@
+severity,message,signal,value
+CRITICAL,Unusual ICMP traffic spike,ICMP,0.2075
+WARNING,Abnormal latency event detected,LATENCY,126.0
+ALERT,Possible port scanning activity,104.18.24.162,120.0
+WARNING,Packet burst from single source,172.16.20.63,185.0

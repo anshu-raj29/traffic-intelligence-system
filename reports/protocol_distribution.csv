@@ -1,0 +1,7 @@
+protocol,packets,percentage
+TCP,279,34.88
+ICMP,166,20.75
+UDP,148,18.5
+HTTPS,81,10.12
+DNS,76,9.5
+HTTP,50,6.25

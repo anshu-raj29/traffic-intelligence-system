@@ -1,0 +1,17 @@
+Traffic Intelligence System - Demo Report
+================================================
+
+total_packets: 800
+active_connections: 798
+avg_latency_ms: 80.31
+p95_latency_ms: 385.67
+total_bandwidth_kbps: 4548.98
+unique_sources: 356
+unique_destinations: 656
+
+Alerts
+----------------
+[CRITICAL] Unusual ICMP traffic spike | ICMP=0.2075
+[WARNING] Abnormal latency event detected | LATENCY=126
+[ALERT] Possible port scanning activity | 104.18.24.162=120
+[WARNING] Packet burst from single source | 172.16.20.63=185
